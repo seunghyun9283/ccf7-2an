@@ -261,10 +261,11 @@ img { display: block; max-width: 100%; }
 .slot-txt {
   position: absolute; top: 0.8rem; left: var(--pad); right: 0.8rem; margin: 0;
   color: #000;
-  font-size: var(--fs-text); font-weight: 700; line-height: 1.35; letter-spacing: -0.02em; word-break: keep-all;
+  font-size: var(--fs-small); font-weight: 700; line-height: 1.35; word-break: keep-all;
 }
 .slot-pro .slot-txt { left: 0.8rem; }
-.slot-org, .slot-sub { display: block; margin-top: 0.4rem; font-size: var(--fs-small); font-weight: 500; letter-spacing: 0; }
+.slot-sub { display: block; }
+.slot-org { display: block; margin-top: 0.4rem; font-weight: 500; }
 
 .sched { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid #000; }
 .sched li {
