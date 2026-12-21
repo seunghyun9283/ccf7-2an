@@ -266,6 +266,7 @@ img { display: block; max-width: 100%; }
   font-size: var(--fs-small); font-weight: 700; line-height: 1.35; word-break: keep-all;
 }
 .slot-pro .slot-txt { left: 0.8rem; }
+.slot-title { font-weight: 500; }
 
 .slot-photo {
   position: absolute; left: 0; bottom: 0; width: 100%;
