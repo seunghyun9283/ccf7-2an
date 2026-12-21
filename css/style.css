@@ -54,11 +54,11 @@ img { display: block; max-width: 100%; }
 }
 .nowrap { white-space: nowrap; }
 
-.c-obj   { --c: #8E58FD; --t: #39017B; --t2: #140032; }
-.c-taste { --c: #FD3ADE; --t: #7C006B; --t2: #49023F; }
-.c-space { --c: #8708A3; --t: #E282FD; --t2: #EEB9FE; }
-.c-play  { --c: #1C69FC; --t: #001E61; --t2: #FFFFFF; }
-.c-ease  { --c: #FD731C; --t: #7A3202; --t2: #501E01; }
+.c-obj   { --c: #8E58FD; --t: #39017B; --t3: #6E37CC; --t2: #140032; }
+.c-taste { --c: #FD3ADE; --t: #7C006B; --t3: #C722AE; --t2: #49023F; }
+.c-space { --c: #8708A3; --t: #E282FD; --t3: #AC3AC8; --t2: #EEB9FE; }
+.c-play  { --c: #1C69FC; --t: #001E61; --t3: #114BBE; --t2: #FFFFFF; }
+.c-ease  { --c: #FD731C; --t: #7A3202; --t3: #C55711; --t2: #501E01; }
 
 .lines {
   height: 100svh;
@@ -80,7 +80,7 @@ img { display: block; max-width: 100%; }
   font-weight: 700; line-height: 1; letter-spacing: -0.03em;
   white-space: nowrap;
 }
-.lines .line:not(.line-top) { color: var(--t); }
+.lines .line:not(.line-top) { color: var(--t3); }
 .line.line-top { color: rgba(255, 255, 255, 0.8); }
 
 .mq-7th { font-family: "Jost", var(--font); font-weight: 480; letter-spacing: 0; }
@@ -94,14 +94,14 @@ img { display: block; max-width: 100%; }
 .mq-track { display: flex; width: max-content; }
 .mq-unit { flex: none; padding-right: 1.25em; }
 
-.lines .line:not(.line-top) { font-size: calc(var(--h) * 1svh / 0.95); }
+.lines .line:not(.line-top) { font-size: min(var(--h) * 1svh / 1.5, 86vw / var(--w)); }
 .lines .line:not(.line-top) .mq-unit { min-width: 100vw; padding-right: 0.8em; animation-delay: calc(var(--dur) / 3 * (var(--at) - 1)); }
 .lines .line:not(.line-top) .mq-track { margin-top: -0.12em; }
-.lines .c-obj { --dur: 29s; --at: 0.05; }
-.lines .c-taste { --dur: 21s; --at: 0.3; }
-.lines .c-space { --dur: 31s; --at: 0.04; }
-.lines .c-play { --dur: 31s; --at: 0.08; }
-.lines .c-ease { --dur: 32s; --at: 0.42; }
+.lines .c-obj { --w: 4.27; --dur: 18s; --at: 0.05; }
+.lines .c-taste { --w: 3.65; --dur: 21s; --at: 0.3; }
+.lines .c-space { --w: 3.98; --dur: 25s; --at: 0.04; }
+.lines .c-play { --w: 3.25; --dur: 19s; --at: 0.08; }
+.lines .c-ease { --w: 3.38; --dur: 32s; --at: 0.42; }
 .line-top .mq-unit { padding-right: 0.75em; }
 .line:hover .mq-unit { animation-play-state: paused; }
 
