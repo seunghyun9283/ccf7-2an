@@ -239,7 +239,7 @@ img { display: block; max-width: 100%; }
   margin: 0;
   padding: 0.4em var(--pad) 0.34em;
   border-bottom: 2px solid var(--c); background: #fff; color: #000;
-  font-size: var(--fs-band); font-weight: 500; line-height: 1.15; letter-spacing: -0.03em;
+  font-size: var(--fs-band); font-weight: 700; line-height: 1.15; letter-spacing: -0.03em;
 }
 .slot-body {
   display: grid; grid-template-columns: 2fr 1fr; gap: 2px;
@@ -259,12 +259,12 @@ img { display: block; max-width: 100%; }
   font-size: var(--fs-small); font-weight: 700; line-height: 1.35; word-break: keep-all;
 }
 .slot-pro .slot-txt { left: 0.8rem; }
-.slot-title { top: auto; bottom: 0.8rem; font-weight: 500; }
+.slot-title { top: auto; bottom: 0.8rem; font-weight: 400; }
 
 .slot-key {
   position: absolute; top: 0.65rem; left: var(--pad); margin: 0;
   color: #000;
-  font-size: var(--fs-band); font-weight: 700; line-height: 1.15; letter-spacing: -0.03em;
+  font-size: var(--fs-band); font-weight: 500; line-height: 1.15; letter-spacing: -0.03em;
 }
 
 .slot-photo {
