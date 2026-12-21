@@ -250,7 +250,7 @@ img { display: block; max-width: 100%; }
   display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 0.4em;
   margin: 0;
   padding: 0.4em var(--pad) 0.34em;
-  border-top: 2px solid var(--c); background: #fff; color: #000;
+  border-bottom: 2px solid var(--c); background: #fff; color: #000;
   font-size: var(--fs-band); font-weight: 700; line-height: 1.15; letter-spacing: -0.03em;
 }
 .slot-no { font-size: 0.55em; letter-spacing: 0; transform: translateY(-0.6em); }
