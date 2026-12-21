@@ -273,6 +273,12 @@ img { display: block; max-width: 100%; }
   font-size: var(--fs-small); font-weight: 700; line-height: 1.35; word-break: keep-all;
 }
 .slot-pro .slot-txt { left: 0.8rem; }
+
+.slot-photo {
+  position: absolute; left: 0; bottom: 0; width: 100%;
+  height: min(100%, calc((100% - 54px) * 1.5));
+  object-fit: contain; object-position: 0 100%;
+}
 .slot-sub { display: block; }
 .slot-org { display: block; margin-top: 0.4rem; font-weight: 500; }
 
