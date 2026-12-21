@@ -21,6 +21,7 @@
   --fs-small: 0.75rem;
   --fs-input: 1rem;
   --poster-h: min(100svh, calc(var(--app-w) * 841 / 594));
+  --pin: 60svh;
   --gap: 5rem;
   --cta-fs: 0.8125rem;
 }
@@ -140,12 +141,12 @@ img { display: block; max-width: 100%; }
 @property --k { syntax: "<custom-ident>"; inherits: true; initial-value: idle; }
 @keyframes go { from { --go: 0; --k: idle; } to { --go: 1; --k: leave; } }
 @keyframes leave { from { transform: var(--k-from); } to { transform: var(--k-to); } }
-@keyframes pin { from { transform: translateY(0); } to { transform: translateY(60svh); } }
+@keyframes pin { from { transform: translateY(0); } to { transform: translateY(var(--pin)); } }
 
 @supports (animation-timeline: scroll()) {
   @media (prefers-reduced-motion: no-preference) {
     .intro {
-      height: calc(160svh + 160px);
+      height: calc(var(--pin) + 100svh + 160px);
       background: #fff;
       animation-name: go;
       animation-duration: auto;
@@ -164,7 +165,7 @@ img { display: block; max-width: 100%; }
       animation-timing-function: linear;
       animation-fill-mode: both;
       animation-timeline: scroll(root);
-      animation-range: 0px 60svh;
+      animation-range: 0px var(--pin);
     }
     .lines { position: relative; z-index: 1; pointer-events: none; }
     .poster-stage { position: absolute; inset: 0 0 auto; height: 100svh; z-index: 0; pointer-events: none; }
@@ -399,13 +400,24 @@ img { display: block; max-width: 100%; }
     --fs-text: 1rem;
     --fs-small: 0.875rem;
     --cta-fs: 1rem;
-    --poster-h: calc(100svh - 6rem);
+    --full: 1920px;
+    --poster-h: calc(min(100vw, var(--full)) * 841 / 594);
+    --stage: max(100svh + 160px, var(--poster-h));
+    --pin: 30svh;
   }
 
   .intro-info { left: var(--edge); right: auto; top: calc(1.5rem + (var(--cta-fs) * 2.5 + 2px - 2.5em) / 2); font-size: 1rem; }
   .cta { top: 1.5rem; right: var(--edge); }
 
-  .teaser { width: min(100vw - var(--edge) * 2, 1280px, (100svh - 8rem) * 16 / 9); max-width: none; }
+  .poster-stage, .poster-box { height: var(--poster-h); place-items: start center; }
+  .poster-box { transform-origin: 50% 50svh; }
+  .poster-ph { place-content: start center; padding-top: 46svh; }
+
+  .teaser { --rest: 0px; max-width: var(--full); }
+
+  .zone { max-width: none; }
+  .theme, #schedule, #apply { max-width: var(--app-max); margin-left: auto; margin-right: auto; }
+  #sessions { max-width: var(--full); margin-left: auto; margin-right: auto; }
 
   .theme { display: grid; grid-template-columns: 2fr 3fr; column-gap: 3rem; align-items: start; }
   .theme-h { margin: 0; line-height: 1.3; }
@@ -414,11 +426,11 @@ img { display: block; max-width: 100%; }
   .sec-h { margin-bottom: 2rem; }
 
   .slot + .slot { margin-top: 3rem; }
-  .slot-h { padding-bottom: 0.5em; }
-  .slot-key { top: 1.1rem; left: var(--in); font-size: 1.75rem; }
-  .slot-txt { top: 1.25rem; left: var(--in); right: var(--in); font-size: 1rem; }
-  .slot-pro .slot-txt { left: var(--in); }
-  .slot-title { top: auto; bottom: 1.25rem; font-size: 1.125rem; }
+  .slot-h { padding: 0.4em var(--edge) 0.5em; font-size: 2.25rem; }
+  .slot-key { top: 1.75rem; left: var(--edge); font-size: 2rem; }
+  .slot-txt { top: 2rem; left: var(--edge); right: var(--edge); font-size: 1.25rem; }
+  .slot-pro .slot-txt { left: 2rem; right: 2rem; }
+  .slot-title { top: auto; bottom: 2rem; font-size: 1.375rem; }
   .slot-photo { height: 100%; }
 
   .sched li { grid-template-columns: 6rem 1fr 18rem; padding: 1.15rem var(--in); }
@@ -430,4 +442,12 @@ img { display: block; max-width: 100%; }
   .end-info { grid-template-columns: 1fr 2fr 1fr 1fr; column-gap: 2rem; padding: 5rem 0 4rem; }
   .end-info > div { display: block; }
   .end-info dt { margin-bottom: 0.5rem; }
+}
+@supports (animation-timeline: scroll()) {
+  @media (min-width: 900px) and (prefers-reduced-motion: no-preference) {
+    .intro { height: calc(var(--pin) + var(--stage)); }
+    .intro-stage { height: var(--stage); }
+    .poster-stage { height: var(--poster-h); }
+    .teaser { --tail: calc(var(--stage) - var(--poster-h)); }
+  }
 }
