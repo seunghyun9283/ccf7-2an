@@ -58,21 +58,21 @@ img { display: block; max-width: 100%; }
 .c-play  { --c: #1C69FC; --t: #001E61; --t2: #FFFFFF; }
 .c-ease  { --c: #FD731C; --t: #7A3202; --t2: #501E01; }
 
-.lines {
-  --line-h: calc(100svh / 7);
-  display: grid;
-  grid-template-rows: 2fr repeat(5, 1fr);
-  height: 100svh;
-}
+.lines { height: 100svh; }
+.lines .line { height: calc(var(--h) * 1svh); font-size: calc(var(--h) * 1svh / 1.75); }
+.lines .line:nth-child(1) { --h: 28.6; }
+.lines .line:nth-child(2) { --h: 17; }
+.lines .line:nth-child(3) { --h: 10; }
+.lines .line:nth-child(4) { --h: 13.5; }
+.lines .line:nth-child(5) { --h: 22.5; }
+.lines .line:nth-child(6) { --h: 8.4; }
 .line {
   display: flex; align-items: center;
   overflow: hidden;
   background: var(--c);
-  font-size: calc(var(--line-h) / 1.75);
   font-weight: 700; line-height: 1; letter-spacing: -0.03em;
   white-space: nowrap;
 }
-.lines .line:first-child { font-size: calc(var(--line-h) * 2 / 1.75); }
 .lines .line:not(.line-top) { color: var(--t); }
 .line.line-top { color: rgba(255, 255, 255, 0.8); }
 
@@ -95,11 +95,11 @@ img { display: block; max-width: 100%; }
 }
 
 .lines .line:nth-child(1) { --dur: 42.6s; }
-.lines .line:nth-child(2) { --dur: 35.7s; }
-.lines .line:nth-child(3) { --dur: 37.1s; }
-.lines .line:nth-child(4) { --dur: 45.7s; }
-.lines .line:nth-child(5) { --dur: 35.4s; }
-.lines .line:nth-child(6) { --dur: 67.8s; }
+.lines .line:nth-child(2) { --dur: 42.5s; }
+.lines .line:nth-child(3) { --dur: 26.0s; }
+.lines .line:nth-child(4) { --dur: 43.2s; }
+.lines .line:nth-child(5) { --dur: 55.8s; }
+.lines .line:nth-child(6) { --dur: 39.9s; }
 
 .intro-stage { position: relative; }
 .intro-info {
@@ -163,8 +163,11 @@ img { display: block; max-width: 100%; }
     .lines { position: relative; z-index: 1; pointer-events: none; }
     .teaser { position: absolute; inset: 0 0 auto; height: 100svh; z-index: 0; pointer-events: none; }
 
-    .lines .line:first-child { box-shadow: 0 calc(var(--line-h) * -2 + 1px) 0 0 var(--c); }
-    .lines .line:last-child { box-shadow: 0 calc(var(--line-h) - 1px) 0 0 var(--c), 0 calc(var(--line-h) * 2 - 2px) 0 0 var(--c); }
+    .lines .line:first-child { box-shadow: 0 calc(var(--h) * -1svh + 1px) 0 0 var(--c); }
+    .lines .line:last-child {
+      --s: calc(var(--h) * 1svh - 1px);
+      box-shadow: 0 var(--s) 0 0 var(--c), 0 calc(var(--s) * 2) 0 0 var(--c), 0 calc(var(--s) * 3) 0 0 var(--c), 0 calc(var(--s) * 4) 0 0 var(--c);
+    }
 
     .lines .line, .intro-info, .teaser-box {
       animation-name: var(--k);
