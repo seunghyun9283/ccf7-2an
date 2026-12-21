@@ -66,8 +66,8 @@ img { display: block; max-width: 100%; }
 
   --cast: 0 -3px 3px 4px rgba(24, 0, 40, 0.22), 0 -14px 18px 20px rgba(24, 0, 40, 0.28);
 }
-.lines .line { position: relative; box-shadow: var(--cast); height: calc(var(--h) * 1svh); font-size: calc(var(--h) * 1svh / 1.75); }
-.lines .line:nth-child(1) { --h: 28.6; z-index: 6; font-size: calc(var(--h) * 0.5svh / 1.75); }
+.lines .line { position: relative; box-shadow: var(--cast); height: calc(var(--h) * 1svh); font-size: calc(var(--h) * 0.5svh / 1.75); }
+.lines .line:nth-child(1) { --h: 28.6; z-index: 6; }
 .lines .line:nth-child(2) { --h: 17; z-index: 5; }
 .lines .line:nth-child(3) { --h: 10; z-index: 4; }
 .lines .line:nth-child(4) { --h: 13.5; z-index: 3; }
@@ -81,6 +81,7 @@ img { display: block; max-width: 100%; }
   white-space: nowrap;
 }
 .lines .line:not(.line-top) { color: var(--t); }
+.lines .line.c-ease { color: var(--t2); }
 .line.line-top { color: rgba(255, 255, 255, 0.8); }
 
 .mq-7th { font-family: "Jost", var(--font); font-weight: 480; letter-spacing: 0; }
@@ -93,7 +94,7 @@ img { display: block; max-width: 100%; }
 }
 .mq-track { display: flex; width: max-content; }
 .mq-unit { flex: none; padding-right: 1.25em; }
-.lines .line:not(.line-top) .mq-unit { padding-right: 2.5em; }
+.lines .line:not(.line-top) .mq-unit { padding-right: 8em; }
 .line-top .mq-unit { padding-right: 0.75em; }
 .line:hover .mq-unit { animation-play-state: paused; }
 
@@ -103,11 +104,11 @@ img { display: block; max-width: 100%; }
 }
 
 .lines .line:nth-child(1) { --dur: 21.8s; }
-.lines .line:nth-child(2) { --dur: 21.1s; }
-.lines .line:nth-child(3) { --dur: 13.2s; }
-.lines .line:nth-child(4) { --dur: 22.5s; }
-.lines .line:nth-child(5) { --dur: 23.8s; }
-.lines .line:nth-child(6) { --dur: 15.9s; }
+.lines .line:nth-child(2) { --dur: 19.2s; }
+.lines .line:nth-child(3) { --dur: 12.5s; }
+.lines .line:nth-child(4) { --dur: 20.8s; }
+.lines .line:nth-child(5) { --dur: 23.2s; }
+.lines .line:nth-child(6) { --dur: 15.4s; }
 
 .intro-stage { position: relative; overflow-x: clip; }
 .intro-info {
