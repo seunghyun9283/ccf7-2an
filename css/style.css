@@ -90,13 +90,13 @@ img { display: block; max-width: 100%; }
   fill: currentColor;
 }
 .mq-track { display: flex; width: max-content; }
-.mq-group { flex: none; }
-.mq-unit { padding-right: 1.25em; }
+.mq-unit { flex: none; padding-right: 1.25em; }
 .line-top .mq-unit { padding-right: 0.75em; }
-.line:hover .mq-track { animation-play-state: paused; }
-@keyframes mq { to { transform: translateX(-50%); } }
+.line:hover .mq-unit { animation-play-state: paused; }
+
+@keyframes mq { to { transform: translateX(-100%); } }
 @media (prefers-reduced-motion: no-preference) {
-  .mq-track { animation: mq var(--dur, 40s) linear infinite; }
+  .mq-unit { animation: mq calc(var(--dur, 40s) / 3) linear infinite; }
 }
 
 .lines .line:nth-child(1) { --dur: 42.6s; }
