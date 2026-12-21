@@ -82,6 +82,7 @@ img { display: block; max-width: 100%; }
 }
 .lines .line:not(.line-top) { color: var(--t3); }
 .line.line-top { color: rgba(255, 255, 255, 0.8); }
+.lines .line.line-top { color: #8E1223; }
 
 .mq-7th { font-family: "Jost", var(--font); font-weight: 480; letter-spacing: 0; }
 .mq-logo {
