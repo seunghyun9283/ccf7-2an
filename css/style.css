@@ -91,6 +91,8 @@ img { display: block; max-width: 100%; }
 }
 .mq-track { display: flex; width: max-content; }
 .mq-unit { flex: none; padding-right: 1.25em; }
+.mq-w { padding-right: 1.25em; }
+.lines .line:not(.line-top) .mq-unit { padding-right: 0; }
 .line-top .mq-unit { padding-right: 0.75em; }
 .line:hover .mq-unit { animation-play-state: paused; }
 
@@ -100,11 +102,11 @@ img { display: block; max-width: 100%; }
 }
 
 .lines .line:nth-child(1) { --dur: 42.6s; }
-.lines .line:nth-child(2) { --dur: 17.2s; }
-.lines .line:nth-child(3) { --dur: 10.5s; }
-.lines .line:nth-child(4) { --dur: 18.2s; }
-.lines .line:nth-child(5) { --dur: 18.6s; }
-.lines .line:nth-child(6) { --dur: 12.5s; }
+.lines .line:nth-child(2) { --dur: 34.6s; }
+.lines .line:nth-child(3) { --dur: 23.8s; }
+.lines .line:nth-child(4) { --dur: 38.6s; }
+.lines .line:nth-child(5) { --dur: 45.9s; }
+.lines .line:nth-child(6) { --dur: 30.0s; }
 
 .intro-stage { position: relative; overflow-x: clip; }
 .intro-info {
