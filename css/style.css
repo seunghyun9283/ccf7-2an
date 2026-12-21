@@ -93,6 +93,7 @@ img { display: block; max-width: 100%; }
 }
 .mq-track { display: flex; width: max-content; }
 .mq-unit { flex: none; padding-right: 1.25em; }
+.lines .line:not(.line-top) .mq-unit { padding-right: 2.5em; }
 .line-top .mq-unit { padding-right: 0.75em; }
 .line:hover .mq-unit { animation-play-state: paused; }
 
@@ -102,6 +103,11 @@ img { display: block; max-width: 100%; }
 }
 
 .lines .line:nth-child(1) { --dur: 21.8s; }
+.lines .line:nth-child(2) { --dur: 21.1s; }
+.lines .line:nth-child(3) { --dur: 13.2s; }
+.lines .line:nth-child(4) { --dur: 22.5s; }
+.lines .line:nth-child(5) { --dur: 23.8s; }
+.lines .line:nth-child(6) { --dur: 15.9s; }
 
 .intro-stage { position: relative; overflow-x: clip; }
 .intro-info {
