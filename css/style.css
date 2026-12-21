@@ -113,26 +113,39 @@ img { display: block; max-width: 100%; }
 }
 .intro-info > * { display: block; }
 
-.teaser { display: grid; place-items: center; }
-.teaser-box {
-  position: relative;
+.intro { --poster-h: min(100svh, calc(var(--app-w) * 841 / 594)); }
+.poster-stage { display: grid; place-items: center; }
+.poster-box {
+  display: grid; place-items: center;
   width: 100%; height: 100svh;
   background: #fff;
   overflow: hidden;
 }
+.poster { display: block; height: var(--poster-h); width: auto; aspect-ratio: 594 / 841; object-fit: contain; }
+.poster-ph {
+  display: grid; place-content: center;
+  background: #eeeeee; color: rgba(0, 0, 0, 0.6);
+  font-size: var(--fs-small); font-weight: 700; line-height: 1.6; text-align: center;
+}
 
-.teaser-video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; }
+.teaser {
+  --rest: calc((100svh - min(100svh, calc(var(--app-w) * 841 / 594))) / 2);
+  position: relative; z-index: 1;
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  margin-top: calc(5rem - var(--rest) - var(--tail, 0px));
+  background: #fff;
+}
 
 @property --go { syntax: "<number>"; inherits: true; initial-value: 0; }
 @property --k { syntax: "<custom-ident>"; inherits: true; initial-value: idle; }
 @keyframes go { from { --go: 0; --k: idle; } to { --go: 1; --k: leave; } }
 @keyframes leave { from { transform: var(--k-from); } to { transform: var(--k-to); } }
-@keyframes pin { from { transform: translateY(0); } to { transform: translateY(100svh); } }
+@keyframes pin { from { transform: translateY(0); } to { transform: translateY(60svh); } }
 
 @supports (animation-timeline: scroll()) {
   @media (prefers-reduced-motion: no-preference) {
     .intro {
-      height: calc(200svh + 160px);
+      height: calc(160svh + 160px);
       background: #fff;
       animation-name: go;
       animation-duration: auto;
@@ -151,10 +164,11 @@ img { display: block; max-width: 100%; }
       animation-timing-function: linear;
       animation-fill-mode: both;
       animation-timeline: scroll(root);
-      animation-range: 0px 100svh;
+      animation-range: 0px 60svh;
     }
     .lines { position: relative; z-index: 1; pointer-events: none; }
-    .teaser { position: absolute; inset: 0 0 auto; height: 100svh; z-index: 0; pointer-events: none; }
+    .poster-stage { position: absolute; inset: 0 0 auto; height: 100svh; z-index: 0; pointer-events: none; }
+    .teaser { --tail: 160px; }
 
     .lines .line:first-child { box-shadow: 0 calc(var(--h) * -1svh + 1px) 0 0 var(--c), var(--cast); }
     .lines .line:last-child {
@@ -162,7 +176,7 @@ img { display: block; max-width: 100%; }
       box-shadow: 0 var(--s) 0 0 var(--c), 0 calc(var(--s) * 2) 0 0 var(--c), 0 calc(var(--s) * 3) 0 0 var(--c), 0 calc(var(--s) * 4) 0 0 var(--c);
     }
 
-    .lines .line, .intro-info, .teaser-box {
+    .lines .line, .intro-info, .poster-box {
       animation-name: var(--k);
       animation-duration: 0.7s;
       animation-timing-function: cubic-bezier(.22, 1, .36, 1);
@@ -179,7 +193,7 @@ img { display: block; max-width: 100%; }
     .lines .line:nth-child(6) { animation-delay: 0.25s; transition-delay: 0.25s; }
 
     .intro-info { transform: translateX(calc(var(--go) * var(--app-w) * -1.05)); --k-from: translateX(0); --k-to: translateX(calc(var(--app-w) * -1.05)); }
-    .teaser-box {
+    .poster-box {
       transform: scale(calc(0.35 + 0.65 * var(--go))); --k-from: scale(0.35); --k-to: scale(1);
       animation-duration: 0.9s; animation-delay: 0.1s;
       transition-duration: 0.9s; transition-delay: 0.1s;
