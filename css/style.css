@@ -29,8 +29,7 @@ html { -webkit-text-size-adjust: 100%; background: var(--red); }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 body {
   position: relative;
-  max-width: var(--app-max);
-  margin: 0 auto;
+  margin: 0;
   color: var(--fg);
   font: var(--w) var(--fs-small)/1.15 var(--font);
   -webkit-font-smoothing: antialiased;
@@ -38,7 +37,7 @@ body {
 }
 main { background: var(--bg); }
 
-@media (min-width: 431px) { html { background: #e6e6e6; } }
+.zone, .teaser { max-width: var(--app-max); margin-left: auto; margin-right: auto; }
 
 p, h1, h2, ol, dl, dd, figure, fieldset { margin: 0; padding: 0; }
 h2 { font: inherit; }
@@ -103,7 +102,7 @@ img { display: block; max-width: 100%; }
 
 .intro-stage { position: relative; overflow-x: clip; }
 .intro-info {
-  position: absolute; left: var(--pad); right: calc(var(--pad) + 8rem); z-index: 2;
+  position: absolute; left: calc(50% - var(--app-w) / 2 + var(--pad)); right: calc(50% - var(--app-w) / 2 + var(--pad) + 8rem); z-index: 2;
   font-size: min(var(--fs-small), calc((var(--app-w) - var(--pad) * 2 - 8rem) / 12.3));
   top: calc(0.75rem + (var(--cta-fs) * 2.5 + 2px - 2.5em) / 2);
   color: #fff;
@@ -192,7 +191,7 @@ img { display: block; max-width: 100%; }
     .lines .line:nth-child(5) { animation-delay: 0.2s; transition-delay: 0.2s; }
     .lines .line:nth-child(6) { animation-delay: 0.25s; transition-delay: 0.25s; }
 
-    .intro-info { transform: translateX(calc(var(--go) * var(--app-w) * -1.05)); --k-from: translateX(0); --k-to: translateX(calc(var(--app-w) * -1.05)); }
+    .intro-info { transform: translateX(calc(var(--go) * (-50vw - var(--app-w) * 0.55))); --k-from: translateX(0); --k-to: translateX(calc(-50vw - var(--app-w) * 0.55)); }
     .poster-box {
       transform: scale(calc(0.35 + 0.65 * var(--go))); --k-from: scale(0.35); --k-to: scale(1);
       animation-duration: 0.9s; animation-delay: 0.1s;
@@ -367,6 +366,7 @@ img { display: block; max-width: 100%; }
 .submit:focus-visible { outline: 2px solid #000; outline-offset: 3px; }
 
 .end { background: var(--red); color: #fff; }
+.end > :not(.end-band) { max-width: var(--app-max); margin-left: auto; margin-right: auto; }
 .end-info {
   display: grid; row-gap: 1.1rem;
   margin: 0; padding: 3.5rem 0 2.5rem;
