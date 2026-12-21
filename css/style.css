@@ -216,7 +216,7 @@ img { display: block; max-width: 100%; }
 .theme { padding-top: 5rem; }
 .theme-h {
   margin: 0 var(--pad) 2.5rem;
-  font-size: var(--fs-title); font-weight: 700; line-height: 1.12; letter-spacing: -0.03em;
+  font-size: var(--fs-title); font-weight: 700; line-height: 1.28; letter-spacing: -0.03em;
   word-break: keep-all;
 }
 .theme-h > span { display: block; }
