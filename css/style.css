@@ -100,11 +100,11 @@ img { display: block; max-width: 100%; }
 }
 
 .lines .line:nth-child(1) { --dur: 42.6s; }
-.lines .line:nth-child(2) { --dur: 42.5s; }
-.lines .line:nth-child(3) { --dur: 26.0s; }
-.lines .line:nth-child(4) { --dur: 43.2s; }
-.lines .line:nth-child(5) { --dur: 55.8s; }
-.lines .line:nth-child(6) { --dur: 39.9s; }
+.lines .line:nth-child(2) { --dur: 17.2s; }
+.lines .line:nth-child(3) { --dur: 10.5s; }
+.lines .line:nth-child(4) { --dur: 18.2s; }
+.lines .line:nth-child(5) { --dur: 18.6s; }
+.lines .line:nth-child(6) { --dur: 12.5s; }
 
 .intro-stage { position: relative; overflow-x: clip; }
 .intro-info {
