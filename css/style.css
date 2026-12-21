@@ -95,16 +95,19 @@ img { display: block; max-width: 100%; }
 .mq-track { display: flex; width: max-content; }
 .mq-unit { flex: none; padding-right: 1.25em; }
 
-.lines .line:not(.line-top) { --side: var(--pad); font-size: calc(var(--h) * 1svh); color: var(--t3); }
-.lines .line:not(.line-top) .mq-unit { display: flex; align-items: center; gap: 0.3em; min-width: 100vw; padding: 0 0.6em 0 var(--side); }
+.lines .line { --side: var(--pad); }
+.lines .line:not(.line-top) { font-size: calc(var(--h) * 1svh); color: var(--t3); }
+.lines .line:not(.line-top) .mq-unit { display: flex; align-items: center; gap: 0.3em; }
 .han { font-size: 1.31em; font-weight: 900; letter-spacing: 0; transform: translateY(-0.056em); }
 .cap { font-family: "Inter", var(--font); font-size: 1.53em; font-weight: 800; letter-spacing: -0.01em; }
-.lines .c-obj { --dur: 46s; }
-.lines .c-taste { --dur: 28s; }
-.lines .c-space { --dur: 45s; }
-.lines .c-play { --dur: 46s; }
-.lines .c-ease { --dur: 32s; }
+.lines .c-obj { --dur: 60s; }
+.lines .c-taste { --dur: 46s; }
+.lines .c-space { --dur: 65s; }
+.lines .c-play { --dur: 58s; }
+.lines .c-ease { --dur: 58s; }
 .line-top .mq-unit { padding-right: 0.75em; }
+
+.lines .line .mq-unit { padding: 0 calc(100vw - var(--side)) 0 var(--side); }
 .line:hover .mq-unit { animation-play-state: paused; }
 
 @keyframes mq { to { transform: translateX(-100%); } }
@@ -112,7 +115,7 @@ img { display: block; max-width: 100%; }
   .mq-unit { animation: mq calc(var(--dur, 40s) / 3) linear infinite; }
 }
 
-.lines .line:nth-child(1) { --dur: 21.8s; }
+.lines .line-top { --dur: 33s; }
 
 .intro-stage { position: relative; overflow-x: clip; }
 .intro-info {
@@ -419,12 +422,13 @@ img { display: block; max-width: 100%; }
 
   .intro-info { left: var(--edge); right: auto; top: calc(1.5rem + (var(--cta-fs) * 2.5 + 2px - 2.5em) / 2); font-size: 1rem; }
   .cta { top: 1.5rem; right: var(--edge); }
-  .lines .line:not(.line-top) { --side: var(--edge); }
-  .lines .c-obj { --dur: 58s; }
-  .lines .c-taste { --dur: 67s; }
-  .lines .c-space { --dur: 81s; }
-  .lines .c-play { --dur: 58s; }
-  .lines .c-ease { --dur: 101s; }
+  .lines .line { --side: var(--edge); }
+  .lines .line-top { --dur: 61s; }
+  .lines .c-obj { --dur: 100s; }
+  .lines .c-taste { --dur: 91s; }
+  .lines .c-space { --dur: 121s; }
+  .lines .c-play { --dur: 98s; }
+  .lines .c-ease { --dur: 127s; }
 
   .poster-stage, .poster-box { height: var(--poster-h); place-items: start center; }
   .poster-box { transform-origin: 50% 50svh; }
