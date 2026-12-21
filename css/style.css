@@ -54,11 +54,11 @@ img { display: block; max-width: 100%; }
 }
 .nowrap { white-space: nowrap; }
 
-.c-obj   { --c: #8E58FD; --t: #39017B; --t2: #140032; }
-.c-taste { --c: #FD3ADE; --t: #7C006B; --t2: #49023F; }
-.c-space { --c: #8708A3; --t: #E282FD; --t2: #EEB9FE; }
-.c-play  { --c: #1C69FC; --t: #001E61; --t2: #FFFFFF; }
-.c-ease  { --c: #FD731C; --t: #7A3202; --t2: #501E01; }
+.c-obj   { --c: #8E58FD; --t: #39017B; --t3: #6E37CC; --t2: #140032; }
+.c-taste { --c: #FD3ADE; --t: #7C006B; --t3: #C722AE; --t2: #49023F; }
+.c-space { --c: #8708A3; --t: #E282FD; --t3: #AC3AC8; --t2: #EEB9FE; }
+.c-play  { --c: #1C69FC; --t: #001E61; --t3: #114BBE; --t2: #FFFFFF; }
+.c-ease  { --c: #FD731C; --t: #7A3202; --t3: #C55711; --t2: #501E01; }
 
 .lines {
   height: 100svh;
@@ -94,7 +94,7 @@ img { display: block; max-width: 100%; }
 .mq-track { display: flex; width: max-content; }
 .mq-unit { flex: none; padding-right: 1.25em; }
 
-.lines .line:not(.line-top) { --side: var(--pad); font-size: calc(var(--h) * 1svh); color: #000; }
+.lines .line:not(.line-top) { --side: var(--pad); font-size: calc(var(--h) * 1svh); color: var(--t3); }
 .lines .line:not(.line-top) .mq-unit { display: flex; align-items: center; gap: 0.3em; min-width: 100vw; padding: 0 0.6em 0 var(--side); }
 .han { font-size: 1.31em; font-weight: 900; letter-spacing: 0; transform: translateY(-0.056em); }
 .cap { font-family: "Inter", var(--font); font-size: 1.53em; font-weight: 800; letter-spacing: -0.01em; }
