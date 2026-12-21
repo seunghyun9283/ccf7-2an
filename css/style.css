@@ -94,14 +94,13 @@ img { display: block; max-width: 100%; }
 .mq-track { display: flex; width: max-content; }
 .mq-unit { flex: none; padding-right: 1.25em; }
 
-.lines .line:not(.line-top) { font-size: min(var(--h) * 1svh / 1.5, 86vw / var(--w)); }
 .lines .line:not(.line-top) .mq-unit { min-width: 100vw; padding-right: 0.8em; animation-delay: calc(var(--dur) / 3 * (var(--at) - 1)); }
 .lines .line:not(.line-top) .mq-track { margin-top: -0.12em; }
-.lines .c-obj { --w: 4.27; --dur: 18s; --at: 0.05; }
-.lines .c-taste { --w: 3.65; --dur: 21s; --at: 0.3; }
-.lines .c-space { --w: 3.98; --dur: 25s; --at: 0.04; }
-.lines .c-play { --w: 3.25; --dur: 19s; --at: 0.08; }
-.lines .c-ease { --w: 3.38; --dur: 32s; --at: 0.42; }
+.lines .c-obj { --dur: 18s; --at: 0.05; }
+.lines .c-taste { --dur: 21s; --at: 0.3; }
+.lines .c-space { --dur: 25s; --at: 0.04; }
+.lines .c-play { --dur: 18s; --at: 0.08; }
+.lines .c-ease { --dur: 32s; --at: 0.42; }
 .line-top .mq-unit { padding-right: 0.75em; }
 .line:hover .mq-unit { animation-play-state: paused; }
 
