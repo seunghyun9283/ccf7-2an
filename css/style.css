@@ -449,10 +449,11 @@ img { display: block; max-width: 100%; }
 
   .slot + .slot { margin-top: 3rem; }
   .slot-h { padding-bottom: 1em; }
-  .slot-key { top: 1.1rem; left: var(--in); font-size: 1.75rem; }
+  .slot-key { top: 1.1rem; left: var(--in); font-size: 1.75rem; font-weight: 700; }
+  .slot-h { font-weight: 500; }
   .slot-txt { top: 1.25rem; left: var(--in); right: var(--in); font-size: 1rem; }
   .slot-pro .slot-txt { left: var(--in); }
-  .slot-title { top: auto; bottom: 1.25rem; font-size: 1.125rem; }
+  .slot-title { top: auto; bottom: 1.25rem; font-size: 1.125rem; font-weight: 500; }
   .slot-photo { height: 100%; }
 
   .sched li { grid-template-columns: 6rem 1fr 18rem; padding: 1.15rem var(--in); }
