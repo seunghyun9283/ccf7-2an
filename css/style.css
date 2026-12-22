@@ -120,30 +120,12 @@ img { display: block; max-width: 100%; }
   .cv-obj.cv-case { width: calc(var(--u) * 466); left: 14.3vw; right: auto; }
 }
 
-.line.line-top {
-  display: flex; align-items: center;
-  overflow: hidden;
-  background: var(--c);
-  color: rgba(255, 255, 255, 0.8);
-  font-weight: 700; line-height: 1; letter-spacing: -0.03em;
-  white-space: nowrap;
-}
-
-.mq-7th { font-family: "Jost", var(--font); font-weight: 480; letter-spacing: 0; }
 .mq-logo {
   display: inline-block;
   width: 2.033em; height: 0.745em;
   vertical-align: -0.031em;
   margin-right: 0.26em;
   fill: currentColor;
-}
-.mq-track { display: flex; width: max-content; }
-.mq-unit { flex: none; padding-right: 0.75em; }
-.line:hover .mq-unit { animation-play-state: paused; }
-
-@keyframes mq { to { transform: translateX(-100%); } }
-@media (prefers-reduced-motion: no-preference) {
-  .mq-unit { animation: mq calc(var(--dur, 40s) / 3) linear infinite; }
 }
 
 .intro-stage { position: relative; overflow-x: clip; }
@@ -409,7 +391,7 @@ img { display: block; max-width: 100%; }
 .submit:focus-visible { outline: 2px solid #000; outline-offset: 3px; }
 
 .end { background: var(--red); color: #fff; }
-.end > :not(.end-band) { max-width: var(--app-max); margin-left: auto; margin-right: auto; }
+.end > .end-info, .end > .end-copy { max-width: var(--app-max); margin-left: auto; margin-right: auto; }
 .end-info {
   display: grid; row-gap: 1.1rem;
   margin: 0; padding: 3.5rem 0 2.5rem;
@@ -423,11 +405,6 @@ img { display: block; max-width: 100%; }
 .end a:hover { color: #fff; text-decoration-thickness: 2px; }
 .end :focus-visible { outline-color: #fff; }
 .end-copy { margin: 0; padding: 0 var(--pad) 2rem; font-size: var(--fs-small); }
-.line.end-band {
-  --c: var(--red); --dur: 42.6s;
-  height: calc(100svh * 2 / 7);
-  font-size: calc(100svh * 2 / 7 / 1.75);
-}
 
 @media (min-width: 900px) {
   :root {
