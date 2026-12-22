@@ -312,8 +312,13 @@ img { display: block; max-width: 100%; }
 }
 
 .slot-pro { overflow: hidden; --ph: 118%; --hy: 40px; --hx: 50%; }
+
+.slot-photo[src*="speaker-1"] { --up: .045; }
+.slot-photo[src*="speaker-4"] { --up: .035; }
+.slot-photo[src*="speaker-5"] { --up: .016; }
+.slot-photo[src*="speaker-1"], .slot-photo[src*="speaker-4"], .slot-photo[src*="speaker-5"] { height: calc(var(--ph) * (1 + var(--up) * 1.6)); top: calc(var(--hy) - var(--ph) * (1 + var(--up) * 1.6) * 0.345 - var(--ph) * var(--up)); }
 .slot-photo {
-  position: absolute; left: var(--hx); top: calc(var(--hy) - var(--ph) * 0.345);
+  position: absolute; left: var(--hx); top: calc(var(--hy) - var(--ph) * 0.345 - var(--ph) * var(--up, 0));
   width: auto; height: var(--ph); max-width: none;
   transform: translateX(-47%);
 }
