@@ -315,7 +315,7 @@ img { display: block; max-width: 100%; }
 
 .slot-photo[src*="speaker-1"] { --up: .045; }
 .slot-photo[src*="speaker-4"] { --up: .035; }
-.slot-photo[src*="speaker-5"] { --up: .016; }
+.slot-photo[src*="speaker-5"] { --up: .052; }
 .slot-photo[src*="speaker-1"], .slot-photo[src*="speaker-4"], .slot-photo[src*="speaker-5"] { height: calc(var(--ph) * (1 + var(--up) * 1.6)); top: calc(var(--hy) - var(--ph) * (1 + var(--up) * 1.6) * 0.345 - var(--ph) * var(--up)); }
 .slot-photo {
   position: absolute; left: var(--hx); top: calc(var(--hy) - var(--ph) * 0.345 - var(--ph) * var(--up, 0));
@@ -461,6 +461,7 @@ img { display: block; max-width: 100%; }
   .slot-pro .slot-txt { left: var(--in); font-size: 0.875rem; }
   .slot-title { top: auto; bottom: 1.25rem; font-size: 1.125rem; }
   .slot-pro { --ph: 130%; --hy: 62px; --hx: 51%; }
+  .slot-photo[src*="speaker-5"] { --up: .016; }
 
   .sched li { grid-template-columns: 6rem 1fr 18rem; padding: 1.15rem var(--in); }
   .sc-who { grid-column: 3; margin-top: 0; }
