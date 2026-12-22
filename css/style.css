@@ -327,6 +327,7 @@ img { display: block; max-width: 100%; }
   width: auto; height: var(--ph); max-width: none;
   transform: translateX(-47%);
 }
+.optic-a { margin-left: 0.12em; }
 .slot-sub { display: block; }
 .slot-org { display: block; margin-top: 0.4rem; font-weight: 500; }
 
