@@ -301,7 +301,7 @@ img { display: block; max-width: 100%; }
   color: #000;
   font-size: var(--fs-small); font-weight: 700; line-height: 1.35; word-break: keep-all;
 }
-.slot-pro .slot-txt { left: 0.8rem; }
+.slot-pro .slot-txt { top: 0.55rem; left: 0.8rem; line-height: 1.25; }
 .slot-title { top: auto; bottom: 0.8rem; font-size: 0.6875rem; font-weight: 500; }
 
 .slot-key {
@@ -310,14 +310,14 @@ img { display: block; max-width: 100%; }
   font-size: 1.125rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.03em;
 }
 
-.slot-pro { overflow: hidden; --head: 56px; }
+.slot-pro { overflow: hidden; --head: 42px; }
 .slot-photo {
   position: absolute; left: 50%; top: calc(var(--head) - 125% * 0.331);
   width: auto; height: 125%; max-width: none;
   transform: translateX(-50%);
 }
 .slot-sub { display: block; }
-.slot-org { display: block; margin-top: 0.4rem; font-weight: 500; }
+.slot-org { display: block; margin-top: 0.15rem; font-weight: 500; }
 
 .sched { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid #000; }
 .sched li {
@@ -452,9 +452,9 @@ img { display: block; max-width: 100%; }
   .slot-h { padding-bottom: 1em; }
   .slot-key { top: 1.1rem; left: var(--in); font-size: 1.75rem; }
   .slot-txt { top: 1.25rem; left: var(--in); right: var(--in); font-size: 1rem; }
-  .slot-pro .slot-txt { left: var(--in); }
+  .slot-pro .slot-txt { top: 0.9rem; left: var(--in); }
   .slot-title { top: auto; bottom: 1.25rem; font-size: 1.125rem; }
-  .slot-pro { --head: 96px; }
+  .slot-pro { --head: 72px; }
 
   .sched li { grid-template-columns: 6rem 1fr 18rem; padding: 1.15rem var(--in); }
   .sc-who { grid-column: 3; margin-top: 0; }
