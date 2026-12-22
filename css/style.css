@@ -310,7 +310,7 @@ img { display: block; max-width: 100%; }
   font-size: 1.125rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.03em;
 }
 
-.slot-pro { overflow: hidden; --ph: 118%; --hy: 50px; --hx: 56%; }
+.slot-pro { overflow: hidden; --ph: 118%; --hy: 50px; --hx: 50%; }
 .slot-photo {
   position: absolute; left: var(--hx); top: calc(var(--hy) - var(--ph) * 0.345);
   width: auto; height: var(--ph); max-width: none;
@@ -454,7 +454,7 @@ img { display: block; max-width: 100%; }
   .slot-txt { top: 1.25rem; left: var(--in); right: var(--in); font-size: 1rem; }
   .slot-pro .slot-txt { left: var(--in); font-size: 1rem; }
   .slot-title { top: auto; bottom: 1.25rem; font-size: 1.125rem; }
-  .slot-pro { --ph: 130%; --hy: 15%; --hx: 64%; }
+  .slot-pro { --ph: 130%; --hy: 20%; --hx: 51%; }
 
   .sched li { grid-template-columns: 6rem 1fr 18rem; padding: 1.15rem var(--in); }
   .sc-who { grid-column: 3; margin-top: 0; }
