@@ -263,7 +263,7 @@ img { display: block; max-width: 100%; }
   display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 0.4em;
   margin: 0;
   padding: 0.8em var(--pad) 0.68em;
-  border-bottom: 2px solid var(--c); background: #fff; color: #000;
+  border-bottom: 3px solid var(--c); background: #fff; color: #000;
   font-size: calc(var(--fs-band) / 2);  font-weight: 500; line-height: 1.15; letter-spacing: -0.03em;
 }
 .slot-body {
