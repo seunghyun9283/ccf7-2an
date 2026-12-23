@@ -309,7 +309,7 @@ img { display: block; max-width: 100%; }
   width: auto; height: var(--ph); max-width: none;
   transform: translateX(-47%);
 }
-.slot-label { display: block; margin-bottom: 0.3em; font-size: calc(var(--fs-band) / 2); }
+.slot-label { display: block; margin-bottom: 0.3em; font-size: calc(var(--fs-band) / 2); font-weight: 300; }
 .optic-a { margin-left: 0.12em; }
 .slot-sub { display: block; }
 .slot-org { display: block; margin-top: 0.4rem; font-weight: 500; }
