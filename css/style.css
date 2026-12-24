@@ -389,6 +389,15 @@ img { display: block; max-width: 100%; }
   font: 700 1.25rem/1 var(--font);
   letter-spacing: -0.02em;
 }
+.submit b { font-weight: inherit; }
+.submit + .submit { margin-top: 0.75rem; }
+
+@supports selector(:has(a)) {
+  .submit + .submit { margin-top: 0; }
+  .apply:not(:has([name="attend"]:checked)) .submit b,
+  .apply:not(:has([value="온라인 참석"]:checked)) .submit-on,
+  .apply:has([value="온라인 참석"]:checked) .submit-off { display: none; }
+}
 .submit:hover { background: #fff; color: #000; }
 .submit:focus-visible { outline: 2px solid #000; outline-offset: 3px; }
 
