@@ -463,7 +463,7 @@ img { display: block; max-width: 100%; }
   .apply-wrap { grid-template-columns: 2fr 3fr; column-gap: 4rem; align-items: start; }
   .apply-info dd { text-wrap: balance; }
 
-  .end-info { grid-template-columns: 1fr 2fr 1fr 1fr; column-gap: 2rem; padding: 5rem 0 4rem; }
+  .end-info { grid-template-columns: 1fr 2fr 1fr; column-gap: 2rem; padding: 5rem 0 4rem; }
   .end-info > div { display: block; }
   .end-info dt { margin-bottom: 0.5rem; }
 }
