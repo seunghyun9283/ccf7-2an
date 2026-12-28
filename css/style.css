@@ -206,27 +206,6 @@ img { display: block; max-width: 100%; }
   }
 }
 
-.cta {
-  position: fixed; top: 0.75rem; right: calc(50% - var(--app-w) / 2 + var(--pad)); z-index: 20;
-  display: inline-flex; align-items: center; gap: 0.4em;
-  padding: 0.75em 1.1em;
-  border: 1px solid #000;
-  background: #000; color: #fff;
-  font-size: var(--cta-fs); font-weight: 700; line-height: 1; letter-spacing: -0.01em;
-}
-.cta:hover { background: #fff; color: #000; }
-.cta:focus-visible { outline: 2px solid #000; outline-offset: 3px; box-shadow: 0 0 0 3px #fff; }
-
-@keyframes cta-out { to { opacity: 0; visibility: hidden; } }
-@supports (animation-timeline: view()) {
-  main { timeline-scope: --apply; }
-  #apply { view-timeline: --apply block; }
-  .cta {
-    animation-name: cta-out; animation-duration: auto; animation-timing-function: linear; animation-fill-mode: both;
-    animation-timeline: --apply; animation-range: entry 0% entry 30%;
-  }
-}
-
 .theme { padding-top: var(--gap); }
 .theme-h {
   margin: 0 var(--pad) 2.5rem;
@@ -428,8 +407,6 @@ img { display: block; max-width: 100%; }
     --stage: max(100svh + 160px, var(--poster-h));
     --pin: 30svh;
   }
-
-  .cta { top: 1.5rem; right: var(--edge); }
 
   .poster-stage, .poster-box { height: var(--poster-h); place-items: start center; }
   .poster-box { transform-origin: 50% 50svh; }
