@@ -138,11 +138,6 @@ img { display: block; max-width: 100%; }
   overflow: hidden;
 }
 .poster { display: block; height: var(--poster-h); width: auto; aspect-ratio: 594 / 841; object-fit: contain; }
-.poster-ph {
-  display: grid; place-content: center;
-  background: #eeeeee; color: rgba(0, 0, 0, 0.6);
-  font-size: var(--fs-small); font-weight: 700; line-height: 1.6; text-align: center;
-}
 
 .teaser {
   --rest: calc((100svh - var(--poster-h)) / 2);
@@ -438,7 +433,6 @@ img { display: block; max-width: 100%; }
 
   .poster-stage, .poster-box { height: var(--poster-h); place-items: start center; }
   .poster-box { transform-origin: 50% 50svh; }
-  .poster-ph { place-content: start center; padding-top: 46svh; }
 
   .teaser { --rest: 0px; }
 
