@@ -20,7 +20,7 @@
   --fs-text: 0.875rem;
   --fs-small: 0.75rem;
   --fs-input: 1rem;
-  --poster-h: min(100svh, calc(var(--app-w) * 841 / 594));
+  --poster-h: min(100svh, calc(var(--app-w) * 2247 / 1685));
   --pin: 60svh;
   --gap: 5rem;
   --cta-fs: 0.8125rem;
@@ -137,7 +137,7 @@ img { display: block; max-width: 100%; }
   background: #fff;
   overflow: hidden;
 }
-.poster { display: block; height: var(--poster-h); width: auto; aspect-ratio: 594 / 841; object-fit: contain; }
+.poster { display: block; height: var(--poster-h); width: auto; aspect-ratio: 1685 / 2247; object-fit: contain; }
 
 .teaser {
   --rest: calc((100svh - var(--poster-h)) / 2);
@@ -403,7 +403,7 @@ img { display: block; max-width: 100%; }
     --fs-text: 1rem;
     --fs-small: 0.875rem;
     --cta-fs: 1rem;
-    --poster-h: calc(var(--app-w) * 841 / 594);
+    --poster-h: calc(var(--app-w) * 2247 / 1685);
     --stage: max(100svh + 160px, var(--poster-h));
     --pin: 30svh;
   }
